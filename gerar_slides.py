@@ -63,10 +63,6 @@ def gerar_slide_resumo(arq_destino,tabela,enumeracao):
         '\\begin{center}\n'\
         '\\textcolor{mygreen}{Finalizações Aplicadas: '+str(fin_aplicadas)+'} \\hspace{2cm} \\textcolor{myred}{Finalizações Sofridas: '+str(fin_sofridas)+'}\n'\
         '\\end{center}\n'\
-        '\\begin{center}\n'\
-        'Maior Freguês: \\textbf{'+nome_fr+'}\\hspace{0.5cm} \\textcolor{mygreen}{V: '+str(vit_fr)+'} \\hspace{0.5cm} \\textcolor{myorange}{E: '+str(emp_fr)+'} \\hspace{0.5cm} \\textcolor{myred}{D: '+str(der_fr)+'} \\hspace{0.5cm}\\textcolor{mygreen}{FA: '+str(fa_fr)+'} \\hspace{0.5cm} \\textcolor{myred}{FS: '+str(fs_fr)+'} \\\\ \n'\
-        'Maior Algoz: \\textbf{'+nome_al+'}\\hspace{0.5cm} \\textcolor{mygreen}{V: '+str(vit_al)+'} \\hspace{0.5cm} \\textcolor{myorange}{E: '+str(emp_al)+'} \\hspace{0.5cm} \\textcolor{myred}{D: '+str(der_al)+'} \\hspace{0.5cm}\\textcolor{mygreen}{FA: '+str(fa_al)+'} \\hspace{0.5cm} \\textcolor{myred}{FS: '+str(fs_al)+'}\n'\
-        '\\end{center}\n'\
         '\\begin{columns}\n'\
         '\\begin{column}{0.5\\textwidth}\n'\
         '\\begin{center}\n'\
@@ -81,6 +77,10 @@ def gerar_slide_resumo(arq_destino,tabela,enumeracao):
         '\\[ \\mu ='+media_fs_str+' \\hspace{1cm} \\sigma = '+dp_fs_str+' \\]\n'\
         '\\end{column}\n'\
         '\\end{columns}\n'\
+        '\\begin{center}\n'\
+        'Maior Freguês: \\textbf{'+nome_fr+'}\\hspace{0.5cm} \\textcolor{mygreen}{V: '+str(vit_fr)+'} \\hspace{0.5cm} \\textcolor{myorange}{E: '+str(emp_fr)+'} \\hspace{0.5cm} \\textcolor{myred}{D: '+str(der_fr)+'} \\hspace{0.5cm}\\textcolor{mygreen}{FA: '+str(fa_fr)+'} \\hspace{0.5cm} \\textcolor{myred}{FS: '+str(fs_fr)+'} \\\\ \n'\
+        'Maior Algoz: \\textbf{'+nome_al+'}\\hspace{0.5cm} \\textcolor{mygreen}{V: '+str(vit_al)+'} \\hspace{0.5cm} \\textcolor{myorange}{E: '+str(emp_al)+'} \\hspace{0.5cm} \\textcolor{myred}{D: '+str(der_al)+'} \\hspace{0.5cm}\\textcolor{mygreen}{FA: '+str(fa_al)+'} \\hspace{0.5cm} \\textcolor{myred}{FS: '+str(fs_al)+'}\n'\
+        '\\end{center}\n'\
         '\\end{frame}\n'\
     
     else:
