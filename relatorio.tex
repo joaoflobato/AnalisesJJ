@@ -1,0 +1,829 @@
+\documentclass[10pt]{beamer}
+
+
+\usepackage[portuguese,brazil]{babel}
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{indentfirst}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{subfigure}
+\usepackage[normalem]{ulem}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{bm}
+\usepackage{indentfirst}
+\usepackage{float}
+\usepackage{multicol}
+\usepackage{longtable}
+\usepackage{color,colortbl}
+\usepackage{xcolor}
+\usepackage{dsfont}
+\usepackage{ragged2e}
+\usepackage[dvips]{epsfig}
+\usepackage{subfigure}
+\usepackage{amsmath,amsfonts}
+\usepackage{mathrsfs}
+\usepackage{multimedia}
+\usepackage[all]{xy}
+\usepackage{hyperref}
+\usepackage{subfig}
+\usepackage{cleveref}
+\usepackage{blindtext}
+\usepackage{pgfplots}
+\usepackage{tikz}
+\usepackage{colortbl}
+\usetikzlibrary{shapes.geometric, arrows}
+\usepackage{adjustbox}
+
+\usefonttheme[onlymath]{serif}
+\DeclareMathAlphabet{\mathpzc}{OT1}{pzc}{m}{it}
+\newcommand{\sgn}{\mathop{\mathrm{sgn}}}
+
+
+\definecolor{mygreen}{RGB}{0,176,80}
+\definecolor{myred}{RGB}{195, 40, 30}
+\definecolor{myblack}{RGB}{7, 3, 8}
+\definecolor{myblue}{RGB}{51,51,179}
+\definecolor{mypurple}{RGB}{112,48,160}
+\definecolor{myorange}{RGB}{243,156,18}
+\definecolor{mycolor}{RGB}{159,182,205}
+
+
+\definecolor{bordercolor}{RGB}{195, 40, 30}
+\definecolor{footercolor}{RGB}{195, 40, 30}
+
+
+\usetheme{Warsaw}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+
+
+\setbeamercolor{title}{fg=white,bg=myred}
+
+\setbeamercolor{head}{fg=myblack,bg=myred}
+
+
+
+\setbeamercolor{foot}{fg=myred,bg=myblack}
+
+
+\setbeamercolor{structure}{fg=myred}
+
+\setbeamercolor{item}{fg=myblack}
+
+\setbeamercolor{normal text}{fg=myblack}
+
+\expandafter\addtobeamertemplate\expandafter{footline}{
+\hfill \insertframenumber/\inserttotalframenumber\hspace{5pt}
+}{}
+\title[Jiu-Jitsu em 2025]{\textbf{Lutas de Jiu-Jitsu em 2025}}
+\author[Lobato J.F.C.]{\textbf{João Felipe C. Lobato (Russo)}\\ }
+\institute[GB-Leblon]{Academia Gracie Barra Leblon}
+\date{Dezembro, 2025}
+\begin{document}
+\begin{frame}
+\maketitle
+\end{frame}
+\begin{frame}{Resumo}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 10} \hspace{2cm} \textcolor{myorange}{Empates: 15} \hspace{2cm} \textcolor{myred}{Derrotas: 36}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 21} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 106}
+\end{center}
+\begin{center}
+Maior Freguês: \textbf{Cássio}\hspace{0.5cm} \textcolor{mygreen}{V: 2} \hspace{0.5cm} \textcolor{myorange}{E: 2} \hspace{0.5cm} \textcolor{myred}{D: 0} \hspace{0.5cm}\textcolor{mygreen}{FA: 3} \hspace{0.5cm} \textcolor{myred}{FS: 1} \\ 
+Maior Algoz: \textbf{Pedro}\hspace{0.5cm} \textcolor{mygreen}{V: 0} \hspace{0.5cm} \textcolor{myorange}{E: 1} \hspace{0.5cm} \textcolor{myred}{D: 5} \hspace{0.5cm}\textcolor{mygreen}{FA: 0} \hspace{0.5cm} \textcolor{myred}{FS: 29}
+\end{center}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.35]{Gráficos/Histograma Finalizações Aplicadas.pdf}
+\end{center}
+\[ \mu =0.34 \hspace{1cm} \sigma = 0.60 \]
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.35]{Gráficos/Histograma Finalizações Sofridas.pdf}
+\end{center}
+\[ \mu =1.74 \hspace{1cm} \sigma = 2.10 \]
+\end{column}
+\end{columns}
+\end{frame}
+\begin{frame}{Resumo}
+\begin{center}
+\includegraphics[scale=0.325]{Gráficos/Resultados no tempo.pdf}
+\includegraphics[scale=0.325]{Gráficos/Finalizações no tempo.pdf}
+\end{center}
+\begin{center}
+\includegraphics[scale=0.325]{Gráficos/Resultados por faixa.pdf}
+\includegraphics[scale=0.325]{Gráficos/Finalizações por faixa.pdf}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Bertrand Français}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Marrom
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 2} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Beta}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Beta.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 4}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 9}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Buiú Jr.}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Cinza
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 2} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS CEO da Academia}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/CEO da Academia.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 1}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Cara Teimoso}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Cara Teimoso.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 4}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 10}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Chad}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Chad.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Conterrâneo}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Cássio}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 2} \hspace{2cm} \textcolor{myorange}{Empates: 2} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 3} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 1}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Daniel Criança}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Daniel Criança.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 1}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Daniel Gordo}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca, Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Daniel Gordo.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul, Roxa
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 9}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Daniel do Bibi}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Davi Não Éwerton}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 3}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Davi Éwerton}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Davi Éwerton.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 6}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Engenheiro de Mindset}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Engenheiro de Mindset.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 2} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 3} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Flávio}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Roxa
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Gorezka}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Gulag}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca, Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Gulag.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca, Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 3}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Hugo}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca, Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Hugo.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Roxa, Marrom
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 3}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 14}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Lisboa}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.3]{Personagens/Sem foto.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Luana Paraguaia}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca, Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Luana Paraguaia.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 2} \hspace{2cm} \textcolor{myorange}{Empates: 2} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 4} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 4}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Nassr}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Nassr.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Neymar Fake}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Neymar Fake.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Outro Cássio}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Outro Cássio.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 1}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Pedro}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Pedro.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 5}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 29}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Pupo}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Pupo.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 0} \hspace{2cm} \textcolor{myred}{Derrotas: 2}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 3}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Treino Certo}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Azul
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Treino Certo.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 0} \hspace{2cm} \textcolor{myorange}{Empates: 1} \hspace{2cm} \textcolor{myred}{Derrotas: 0}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 0} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 0}
+\end{center}
+\end{frame}
+\begin{frame}{Russo VS Ukrainsky}
+\begin{columns}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Eu.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Branca
+\end{center}
+\end{column}
+\begin{column}{0.5\textwidth}
+\begin{center}
+\includegraphics[scale=0.08]{Personagens/Ukrainsky.png}
+\end{center}
+\begin{center}
+\textbf{Faixa(s):} Preta
+\end{center}
+\end{column}
+\end{columns}
+\begin{center}
+\textcolor{mygreen}{Vitórias: 1} \hspace{2cm} \textcolor{myorange}{Empates: 2} \hspace{2cm} \textcolor{myred}{Derrotas: 1}
+\end{center}
+\begin{center}
+\textcolor{mygreen}{Finalizações Aplicadas: 1} \hspace{2cm} \textcolor{myred}{Finalizações Sofridas: 2}
+\end{center}
+\end{frame}
+\end{document}

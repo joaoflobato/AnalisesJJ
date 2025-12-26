@@ -1,0 +1,82 @@
+\documentclass[10pt]{beamer}
+
+
+\usepackage[portuguese,brazil]{babel}
+\usepackage[brazil]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{indentfirst}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{subfigure}
+\usepackage[normalem]{ulem}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{bm}
+\usepackage{indentfirst}
+\usepackage{float}
+\usepackage{multicol}
+\usepackage{longtable}
+\usepackage{color,colortbl}
+\usepackage{xcolor}
+\usepackage{dsfont}
+\usepackage{ragged2e}
+\usepackage[dvips]{epsfig}
+\usepackage{subfigure}
+\usepackage{amsmath,amsfonts}
+\usepackage{mathrsfs}
+\usepackage{multimedia}
+\usepackage[all]{xy}
+\usepackage{hyperref}
+\usepackage{subfig}
+\usepackage{cleveref}
+\usepackage{blindtext}
+\usepackage{pgfplots}
+\usepackage{tikz}
+\usepackage{colortbl}
+\usetikzlibrary{shapes.geometric, arrows}
+\usepackage{adjustbox}
+
+\usefonttheme[onlymath]{serif}
+\DeclareMathAlphabet{\mathpzc}{OT1}{pzc}{m}{it}
+\newcommand{\sgn}{\mathop{\mathrm{sgn}}}
+
+
+\definecolor{mygreen}{RGB}{0,176,80}
+\definecolor{myred}{RGB}{195, 40, 30}
+\definecolor{myblack}{RGB}{7, 3, 8}
+\definecolor{myblue}{RGB}{51,51,179}
+\definecolor{mypurple}{RGB}{112,48,160}
+\definecolor{myorange}{RGB}{243,156,18}
+\definecolor{mycolor}{RGB}{159,182,205}
+
+
+\definecolor{bordercolor}{RGB}{195, 40, 30}
+\definecolor{footercolor}{RGB}{195, 40, 30}
+
+
+\usetheme{Warsaw}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+
+
+\setbeamercolor{title}{fg=white,bg=myred}
+
+\setbeamercolor{head}{fg=myblack,bg=myred}
+
+
+
+\setbeamercolor{foot}{fg=myred,bg=myblack}
+
+
+\setbeamercolor{structure}{fg=myred}
+
+\setbeamercolor{item}{fg=myblack}
+
+\setbeamercolor{normal text}{fg=myblack}
+
+\expandafter\addtobeamertemplate\expandafter{footline}{
+     \hfill \insertframenumber/\inserttotalframenumber\hspace{5pt}
+}{}
